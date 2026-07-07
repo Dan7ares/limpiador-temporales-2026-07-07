@@ -5,9 +5,9 @@
 **Reclaim disk space in seconds — find and purge junk files with a single command.**
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![CI](https://github.com/tradingalgoritmico0-create/limpiador-temporales-2026-07-07/actions/workflows/ci.yml/badge.svg)](https://github.com/tradingalgoritmico0-create/limpiador-temporales-2026-07-07/actions/workflows/ci.yml)
+[![CI](https://github.com/Dan7ares/limpiador-temporales-2026-07-07/actions/workflows/ci.yml/badge.svg)](https://github.com/Dan7ares/limpiador-temporales-2026-07-07/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/tradingalgoritmico0-create/limpiador-temporales-2026-07-07/pulls)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/Dan7ares/limpiador-temporales-2026-07-07/pulls)
 
 *Zero dependencies · Safe by default · Cross-platform*
 
@@ -25,7 +25,7 @@
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/tradingalgoritmico0-create/limpiador-temporales-2026-07-07.git
+git clone https://github.com/Dan7ares/limpiador-temporales-2026-07-07.git
 cd limpiador-temporales-2026-07-07
 python cleaner.py --help
 ```
@@ -99,6 +99,6 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 
-Built by **Daniel Santiago Amaya** — [GitHub](https://github.com/tradingalgoritmico0-create)
+Built by **Daniel Santiago Amaya** — [GitHub](https://github.com/Dan7ares)
 
 </div>
